@@ -261,3 +261,10 @@ docs/.vitepress/dist/
 docs/.vitepress/cache/
 docs/en/awesome.md
 package-lock.json
+# --- local AMD/ROCm setup (added) ---
+venv_rocm/
+venv_zluda/
+output/
+rocm_*.log
+uv_sync*.log
+
